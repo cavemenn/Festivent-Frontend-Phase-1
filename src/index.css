@@ -1,0 +1,114 @@
+:root {
+  /* Purple-hint palette — one accent, used deliberately rather than everywhere */
+  --text: #4a4458;
+  --text-h: #1c1424;
+  --text-mute: #8a8296;
+  --bg: #faf8f6;
+  --surface: #fffdfb;
+  --border: #e4deea;
+  --accent: #5b33c4;
+  --accent-hover: #47289c;
+  --accent-bg: #f1ecfb;
+  --accent-border: rgba(91, 51, 196, 0.35);
+  --danger: #a8402b;
+  --danger-bg: #fbeee9;
+  --shadow: 0 1px 2px rgba(28, 20, 36, 0.04), 0 8px 20px rgba(28, 20, 36, 0.06);
+  --radius: 10px;
+
+  --display: 'Fraunces', ui-serif, Georgia, serif;
+  --sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 16px/1.55 var(--sans);
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #b8afc7;
+    --text-h: #f3eefa;
+    --text-mute: #756c88;
+    --bg: #150f1e;
+    --surface: #1c1527;
+    --border: #2e2540;
+    --accent: #a486f0;
+    --accent-hover: #bba5f5;
+    --accent-bg: rgba(164, 134, 240, 0.13);
+    --accent-border: rgba(164, 134, 240, 0.4);
+    --danger: #dd8b74;
+    --danger-bg: rgba(221, 139, 116, 0.13);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 20px rgba(0, 0, 0, 0.35);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  /* thin signature bar — the one flourish that says "designed", not "default" */
+  border-top: 4px solid var(--accent);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-border);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0 0 8px;
+}
+
+h1 {
+  font-size: 34px;
+  letter-spacing: -0.4px;
+}
+
+h2 {
+  font-size: 21px;
+  font-style: italic;
+  font-weight: 500;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+p {
+  margin: 4px 0;
+}
